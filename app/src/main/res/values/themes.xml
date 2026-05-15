@@ -1,0 +1,50 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.NimmaGuru" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ng_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/ng_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorTertiary">@color/ng_tertiary</item>
+        <item name="colorOnTertiary">@color/white</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/white</item>
+
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+    </style>
+
+    <style name="Theme.NimmaGuru.Splash.Base" parent="Theme.SplashScreen">
+        <item name="postSplashScreenTheme">@style/Theme.NimmaGuru</item>
+        <item name="windowSplashScreenBackground">@drawable/bg_gradient_green_blue</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_app_icon</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+
+    <style name="Theme.NimmaGuru.Splash" parent="Theme.NimmaGuru.Splash.Base" />
+
+    <!-- Circle crop for guru list avatars (ShapeableImageView) -->
+    <style name="ShapeAppearance.NimmaGuru.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="TextAppearance.NimmaGuru.BottomNav.Active" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="TextAppearance.NimmaGuru.BottomNav.Inactive" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="ThemeOverlay.NimmaGuru.Calendar" parent="">
+        <item name="android:textColorPrimary">@color/ng_primary</item>
+        <item name="colorAccent">@color/ng_secondary</item>
+    </style>
+
+</resources>
+

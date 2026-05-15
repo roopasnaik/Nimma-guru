@@ -1,0 +1,22 @@
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Brand palette: green + blue -->
+    <color name="ng_primary">#1B5E20</color>      <!-- deep green -->
+    <color name="ng_secondary">#1565C0</color>    <!-- deep blue -->
+    <color name="ng_tertiary">#00ACC1</color>     <!-- teal -->
+
+    <color name="ng_bg">#F6FBFF</color>
+    <color name="ng_card">#FFFFFF</color>
+    <color name="ng_text_primary">#0E1A22</color>
+    <color name="ng_text_secondary">#546E7A</color>
+    <color name="ng_divider">#E6EEF5</color>
+
+    <!-- Splash title on dark gradient (high contrast) -->
+    <color name="splash_title_blue">#E3F2FD</color>
+    <color name="splash_title_green">#C8E6C9</color>
+    <!-- Adaptive launcher background (white plate behind foreground) -->
+    <color name="ic_launcher_plate">#FFFFFFFF</color>
+</resources>
+

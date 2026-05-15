@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.nimmaguru.app.fragments.SplashFragment"
+        android:label="Splash">
+        <action
+            android:id="@+id/action_splashFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.nimmaguru.app.fragments.LoginFragment"
+        android:label="Login">
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.nimmaguru.app.fragments.RegisterFragment"
+        android:label="Register">
+        <action
+            android:id="@+id/action_registerFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.nimmaguru.app.fragments.DashboardFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/guruProfileFragment"
+        android:name="com.nimmaguru.app.fragments.GuruProfileFragment"
+        android:label="Guru Profile" />
+
+    <fragment
+        android:id="@+id/searchGuruFragment"
+        android:name="com.nimmaguru.app.fragments.SearchGuruFragment"
+        android:label="Search Guru" />
+
+    <fragment
+        android:id="@+id/guruDetailsFragment"
+        android:name="com.nimmaguru.app.fragments.GuruDetailsFragment"
+        android:label="Guru Details" />
+
+    <fragment
+        android:id="@+id/sessionBookingFragment"
+        android:name="com.nimmaguru.app.fragments.SessionBookingFragment"
+        android:label="Book Session" />
+
+    <fragment
+        android:id="@+id/sessionCalendarFragment"
+        android:name="com.nimmaguru.app.fragments.SessionCalendarFragment"
+        android:label="Calendar" />
+
+    <fragment
+        android:id="@+id/wallOfFameFragment"
+        android:name="com.nimmaguru.app.fragments.WallOfFameFragment"
+        android:label="Wall of Fame" />
+
+    <fragment
+        android:id="@+id/thankYouNotesFragment"
+        android:name="com.nimmaguru.app.fragments.ThankYouNotesFragment"
+        android:label="Thank You Notes" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.nimmaguru.app.fragments.ProfileFragment"
+        android:label="Profile" />
+
+</navigation>
+

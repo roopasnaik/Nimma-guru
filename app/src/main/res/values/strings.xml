@@ -1,0 +1,87 @@
+<resources>
+
+    <string name="app_name">Nimma-Guru</string>
+    <string name="tagline">Community Mentorship Platform</string>
+    <string name="splash_tagline">Learn · Connect · Grow</string>
+    <string name="splash_title_nimma">Nimma-</string>
+    <string name="splash_title_guru">Guru</string>
+
+    <!-- Firebase Google Sign-In -->
+    <string name="default_web_client_id">REPLACE_WITH_WEB_CLIENT_ID</string>
+
+    <!-- Common -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="role">Role</string>
+    <string name="guru">Guru</string>
+    <string name="student">Student</string>
+    <string name="logout">Logout</string>
+    <string name="save">Save</string>
+    <string name="search">Search</string>
+
+    <string name="cd_guru_avatar">Mentor profile photo</string>
+    <string name="cd_user_avatar">Your profile photo</string>
+    <string name="cd_splash_logo">Nimma-Guru logo</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">Welcome back</string>
+    <string name="dashboard_subtitle">
+        Explore mentors, sessions, and your learning journey.
+    </string>
+
+    <!-- Session Booking -->
+    <string name="book_session_title">Book Session</string>
+    <string name="booking_with_guru">Booking with</string>
+    <string name="booking_subject">Subject</string>
+    <string name="booking_date">Date</string>
+    <string name="booking_time">Time</string>
+    <string name="booking_notes">Notes (optional)</string>
+    <string name="booking_confirm">Confirm Booking</string>
+
+    <!-- Booking Subjects -->
+    <string-array name="booking_subjects">
+        <item>Mathematics</item>
+        <item>Science</item>
+        <item>English</item>
+        <item>Kannada</item>
+        <item>Computer Basics</item>
+        <item>Agriculture</item>
+        <item>Carpentry</item>
+        <item>General Mentorship</item>
+    </string-array>
+
+    <!-- My Sessions -->
+    <string name="my_sessions_title">My Sessions</string>
+    <string name="session_date_label">Date</string>
+    <string name="session_time_label">Time</string>
+    <string name="session_notes_label">Notes</string>
+    <string name="session_cancel">Cancel session</string>
+    <string name="sessions_empty_title">No sessions yet</string>
+    <string name="sessions_empty_subtitle">Book a guru from Search to see your sessions here.</string>
+    <string name="sessions_sign_in_required">Please sign in again.</string>
+    <string name="session_cancel_dialog_title">Cancel this session?</string>
+    <string name="session_cancel_dialog_message">The mentor will see this booking as cancelled.</string>
+    <string name="session_cancelled_ok">Session cancelled.</string>
+
+    <!-- Calendar -->
+    <string name="calendar_title">Calendar</string>
+    <string name="calendar_upcoming_summary">Upcoming sessions</string>
+    <string name="calendar_upcoming_line">You have %1$d upcoming session(s).</string>
+    <string name="calendar_booked_dates">Jump to a booked date</string>
+    <string name="calendar_sessions_on">Sessions on %1$s</string>
+    <string name="calendar_no_sessions_day">No sessions on this day.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_change_photo">Change profile photo</string>
+    <string name="profile_name_required">Enter your name</string>
+    <string name="profile_saved">Profile saved.</string>
+    <string name="profile_photo_updated">Photo updated.</string>
+
+    <!-- Wall of Fame -->
+    <string name="wall_of_fame_title">Wall of Fame</string>
+    <string name="fame_points_format">%1$d pts</string>
+
+</resources>

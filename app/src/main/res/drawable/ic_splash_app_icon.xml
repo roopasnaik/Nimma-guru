@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Centered icon on splash (Android 12+); white disc improves contrast on gradient. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/ic_launcher_plate" />
+            <size
+                android:width="288dp"
+                android:height="288dp" />
+        </shape>
+    </item>
+    <item
+        android:bottom="44dp"
+        android:drawable="@drawable/nimma_guru_emblem"
+        android:left="44dp"
+        android:right="44dp"
+        android:top="44dp" />
+</layer-list>

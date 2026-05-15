@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "926306206503",
+    "project_id": "nimmaguru-b508f",
+    "storage_bucket": "nimmaguru-b508f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:926306206503:android:eb492dea26362837d31f02",
+        "android_client_info": {
+          "package_name": "com.nimmaguru.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDN3s3Sb87PkmROSbfyTdVxiy5jNT7eU0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
